@@ -1,0 +1,13 @@
+# Compiled binaries
+osm
+*.o
+*.out
+*.exe
+
+# Temporary files
+*.swp
+*~
+.DS_Store
+
+# Test artifacts
+/tmp/osm_*
